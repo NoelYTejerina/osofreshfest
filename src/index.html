@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="author" content="Noel Yazdani">
+    <meta name="description" content="Festival de Cerveza Oso 2026">
+    <title>Festival Oso 2026</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Varela+Round&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/styles.css">
+</head>
+<body>
+    <main class="container" data-test="app-root">
+
+        <header class="header" data-test="header">
+            <h1 class="visually-hidden">Oso Fresh Festival 2026</h1>
+            <img src="imagenes/cabecero.webp"
+                alt="Oso Fresh Festival 2026 — Descubre las mejores cervezas del mundo"
+                class="header-logo"
+                id="headerLogo">
+            <div id="headerFallback" class="header-fallback hidden">
+                <h2 data-test="header-title">Oso Fresh Festival 2026</h2>
+                <p class="subtitle" id="appSubtitle">Descubre las mejores cervezas del mundo</p>
+            </div>
+        </header>
+
+        <div class="top-row-controls">
+            <div class="switches-container">
+                <!-- Theme Toggle Switch -->
+                <div class="toggle-switch" id="themeToggleBtn" title="Alternar Modo Oscuro">
+                    <span class="toggle-option" id="themeIconLight">☀️</span>
+                    <span class="toggle-option" id="themeIconDark" style="display: inline-flex; align-items: center; justify-content: center;">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+                    </span>
+                    <div class="toggle-slider"></div>
+                </div>
+
+                <!-- Language Toggle Switch -->
+                <div class="toggle-switch" id="langToggleBtn" title="Change Language">
+                    <span class="toggle-option">Es</span>
+                    <span class="toggle-option">En</span>
+                    <div class="toggle-slider"></div>
+                </div>
+            </div>
+            
+            <button id="clearDataBtn" class="clear-btn" title="Borrar progresos">Limpiar datos 🗑️</button>
+        </div>
+
+        <div class="search-sticky" data-test="search-sticky">
+
+            <div class="carousel-wrapper">
+                <button id="carouselLeftBtn" class="carousel-arrow">«</button>
+                <section class="alphabet-search" data-test="alphabet-search" id="alphabetContainer">
+                    <button class="letter-btn" data-letter="A" data-test="letter-btn">A</button>
+                    <button class="letter-btn" data-letter="C" data-test="letter-btn">C</button>
+                    <button class="letter-btn" data-letter="F" data-test="letter-btn">F</button>
+                    <button class="letter-btn" data-letter="G" data-test="letter-btn">G</button>
+                    <button class="letter-btn" data-letter="L" data-test="letter-btn">L</button>
+                    <button class="letter-btn" data-letter="M" data-test="letter-btn">M</button>
+                    <button class="letter-btn" data-letter="O" data-test="letter-btn">O</button>
+                    <button class="letter-btn" data-letter="P" data-test="letter-btn">P</button>
+                    <button class="letter-btn" data-letter="S" data-test="letter-btn">S</button>
+                    <button class="letter-btn" data-letter="T" data-test="letter-btn">T</button>
+                    <button class="letter-btn" data-letter="V" data-test="letter-btn">V</button>
+                </section>
+                <button id="carouselRightBtn" class="carousel-arrow">»</button>
+            </div>
+
+            <section class="search-section" data-test="search-section">
+                <div class="text-search">
+                    <input type="search" id="searchInput" placeholder="Brewery" data-test="search-brewery-input" />
+                </div>
+                <div class="style-search">
+                    <input type="search" id="styleSearchInput" placeholder="Estilo" data-test="search-style-input" />
+                </div>
+            </section>
+        </div>
+
+        <section class="stats" data-test="stats">
+            <div class="stat-item">
+                <span class="stat-label" id="statsBeersLabel">Cervezas:</span>
+                <span class="stat-value" id="beersCount" data-test="stat-beers-count">0</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-label" id="statsCheckedLabel">Probadas:</span>
+                <span class="stat-value" id="beersChecked" data-test="stat-beers-checked">0</span>
+            </div>
+        </section>
+
+        <div id="breweriesContainer" class="breweries-grid" data-test="breweries-container">
+            <!-- Las fábricas se insertarán aquí dinámicamente -->
+        </div>
+
+        <button id="scrollTopBtn" class="scroll-top-btn hidden" title="Volver arriba">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="17 11 12 6 7 11"></polyline>
+                <polyline points="17 18 12 13 7 18"></polyline>
+            </svg>
+        </button>
+
+        <footer class="page-footer" data-test="footer">
+            <img src="imagenes/equipoOso.webp" alt="OsoBrew Festival" class="footer-image">
+
+            <p class="footer-text">
+                © 2026 
+                <a href="https://osobrewco.com/pages/fresh-festival" target="_blank" data-test="footer-link-festival">
+                    OsoFreshFest
+                </a>
+                · 9 de mayo · Pabellón de Chamartín
+            </p>
+
+            <p class="footer-text">
+                Organiza 
+                <a href="https://osobrewco.com/" target="_blank" data-test="footer-link-osobrew">
+                    OsoBrewCo
+                </a>
+            </p>
+        </footer>
+
+    </main>
+
+    <script type="module" src="js/app.js"></script>
+</body>
+</html>

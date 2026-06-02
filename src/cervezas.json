@@ -1,0 +1,500 @@
+[
+  {
+    "id": "f1",
+    "nombre": "Anspach & Hobday",
+    "Origen": "Londres",
+    "logo": "logos/Anspach&Hobday.webp",
+    "cervezas": [
+      {
+        "id": "c1",
+        "nombre": "London Black - Nitro Porter - 4.4%",
+        "untappd_url": "https://untappd.com/b/anspach-and-hobday-london-black/4268903",
+        "rating_untappd": 3.73,
+        "rating_count": 26836
+      },
+      {
+        "id": "c2",
+        "nombre": "The IPA - English IPA - 6.0%",
+        "untappd_url": "https://untappd.com/b/anspach-hobday-the-ipa/3636297",
+        "rating_untappd": 3.55,
+        "rating_count": 6363
+      },
+      {
+        "id": "c3",
+        "nombre": "The Ordinary Bitter - Bitter - 3.4%",
+        "untappd_url": "https://untappd.com/b/anspach-and-hobday-the-ordinary-bitter/3472283",
+        "rating_untappd": 3.47,
+        "rating_count": 6254
+      },
+      {
+        "id": "c4",
+        "nombre": "The Brother Sean (2024) - Stout-Belgian/ Porter - 8.0%",
+        "untappd_url": "https://untappd.com/b/anspach-and-hobday-the-brother-sean-2024/5822956",
+        "rating_untappd": 3.84,
+        "rating_count": 192
+      }
+    ]
+  },
+  {
+    "id": "f2",
+    "nombre": "Cloudwater",
+    "Origen": "Londres",
+    "logo": "logos/Cloudwater.webp",
+    "cervezas": [
+      {
+        "id": "c1",
+        "nombre": "I Say We And I Mean You And I Don´t Know How - DIPA - 8.0%",
+        "untappd_url": "https://untappd.com/b/cloudwater-brew-co-i-say-we-and-i-mean-you-and-i-don-t-know-how/3810685",
+        "rating_untappd": 4.25,
+        "rating_count": 6624
+      },
+      {
+        "id": "c2",
+        "nombre": "The Joy Of Living - BA Chocolate Orange I.Stout - 11.5%",
+        "untappd_url": "https://untappd.com/b/cloudwater-brew-co-the-joy-of-living/6512880",
+        "rating_untappd": 4.13,
+        "rating_count": 281
+      },
+      {
+        "id": "c3",
+        "nombre": "A Sound Unseen - Raspberry & Rhubarb F.Sour - 4.0%",
+        "untappd_url": "https://untappd.com/b/cloudwater-brew-co-a-sound-unseen/6632514",
+        "rating_untappd": 3.56,
+        "rating_count": 141
+      },
+      {
+        "id": "c4",
+        "nombre": "Something Unfamiliar - Soju BA Wild Ale - 8.7%",
+        "untappd_url": "https://untappd.com/b/cloudwater-brew-co-something-unfamiliar/6512875",
+        "rating_untappd": 3.78,
+        "rating_count": 245
+      }
+    ]
+  },
+  {
+    "id": "f3",
+    "nombre": "Factory",
+    "Origen": "Finlandia",
+    "logo": "logos/Factory.webp",
+    "cervezas": [
+      {
+        "id": "c1",
+        "nombre": "Comfortness (Feat Cloudwater) - NEIPA - 7.3%",
+        "untappd_url": "https://untappd.com/b/factory-brewing-comfortness/6656545",
+        "rating_untappd": 4.1,
+        "rating_count": 329
+      },
+      {
+        "id": "c2",
+        "nombre": "Nigth Cap (Feat Left Handed Giant)- DIPA - 8.0%",
+        "untappd_url": "https://untappd.com/b/factory-brewing-night-cap/6656550",
+        "rating_untappd": 4.06,
+        "rating_count": 337
+      },
+      {
+        "id": "c3",
+        "nombre": "Motion Stickless (Feat Track) - TIPA - 10.0%",
+        "untappd_url": "https://untappd.com/b/factory-brewing-motion-sickless/6646442",
+        "rating_untappd": 4.12,
+        "rating_count": 172
+      },
+      {
+        "id": "c4",
+        "nombre": "Anniversary Cake 3ºAnniversary (Feat Two Flint) - Imperial Stout - 12.0%",
+        "untappd_url": "https://untappd.com/b/factory-brewing-anniversary-cake/6574778",
+        "rating_untappd": 4.32,
+        "rating_count": 592
+      }
+    ]
+  },
+  {
+    "id": "f4",
+    "nombre": "Garage",
+    "Origen": "Barcelona",
+    "logo": "logos/Garage.webp",
+    "cervezas": [
+      {
+        "id": "c1",
+        "nombre": "Nectaron Soup - NEIPA - 7.0%",
+        "untappd_url": "https://untappd.com/b/garage-beer-co-soup-nectaron/6683282",
+        "rating_untappd": 4.06,
+        "rating_count": 205
+      },
+      {
+        "id": "c2",
+        "nombre": "Dolcita Soup - NEIPA - 7.0%",
+        "untappd_url": "https://untappd.com/b/garage-beer-co-soup-dolcita/6678935",
+        "rating_untappd": 4.03,
+        "rating_count": 193
+      },
+      {
+        "id": "c3",
+        "nombre": "Double Soup - DIPA - 8.5%",
+        "untappd_url": "https://untappd.com/b/garage-beer-co-soup-dipa/2746279",
+        "rating_untappd": 4.05,
+        "rating_count": 11887
+      }
+    ]
+  },
+  {
+    "id": "f5",
+    "nombre": "Lervig",
+    "Origen": "Noruega",
+    "logo": "logos/Lervig.webp",
+    "cervezas": [
+      {
+        "id": "c1",
+        "nombre": "Supersonic - DIPA - 8.5%",
+        "untappd_url": "https://untappd.com/b/lervig-supersonic/2050741",
+        "rating_untappd": 4.04,
+        "rating_count": 58249
+      },
+      {
+        "id": "c2",
+        "nombre": "LL Hype Dream Blackberry,Strawberry & Vanilla - Pastry Sour - 7.5%",
+        "untappd_url": "https://untappd.com/b/lervig-hype-dream-blackberry-strawberry-and-vanilla-lervig-local/6663345",
+        "rating_untappd": 3.9,
+        "rating_count": 53
+      },
+      {
+        "id": "c3",
+        "nombre": "Peacock by Rackhouse - Imperial Stout - 13.5%",
+        "untappd_url": "https://untappd.com/b/lervig-peacock-by-rackhouse/6198430",
+        "rating_untappd": 4.26,
+        "rating_count": 2711
+      }
+    ]
+  },
+  {
+    "id": "f6",
+    "nombre": "Messorem",
+    "Origen": "Montreal",
+    "logo": "logos/Messorem.webp",
+    "cervezas": [
+      {
+        "id": "c1",
+        "nombre": "Demoliri #0024 XTRM Turbo - NEIPA - 7.0%",
+        "untappd_url": "https://untappd.com/b/messorem-demoliri-0024/6614478",
+        "rating_untappd": 4.25,
+        "rating_count": 372
+      },
+      {
+        "id": "c2",
+        "nombre": "De Nos Sarcophages - DIPA - 8.6%",
+        "untappd_url": "https://untappd.com/b/messorem-de-nos-sarcophages/4223380",
+        "rating_untappd": 4.25,
+        "rating_count": 1971
+      },
+      {
+        "id": "c3",
+        "nombre": "De LÁutre Cote V4 - West Coast IPA - 6.7%",
+        "untappd_url": "https://untappd.com/b/messorem-de-l-autre-cote-v-4/5874043",
+        "rating_untappd": 4.0,
+        "rating_count": 458
+      },
+      {
+        "id": "c4",
+        "nombre": "Black Walls: Bleuets - Wild Ale - 5.5%",
+        "untappd_url": "https://untappd.com/b/messorem-black-walls-bleuets/6527242",
+        "rating_untappd": 4.12,
+        "rating_count": 151
+      }
+    ]
+  },
+  {
+    "id": "f7",
+    "nombre": "Pretty Decent",
+    "Origen": "London",
+    "logo": "logos/PrettyDecent.webp",
+    "cervezas": [
+      {
+        "id": "c1",
+        "nombre": "You Seem Familiar - American West Coast - 5.8%",
+        "untappd_url": "https://untappd.com/b/pretty-decent-beer-co-you-seem-familiar/6671248",
+        "rating_untappd": 3.92,
+        "rating_count": 25
+      },
+      {
+        "id": "c2",
+        "nombre": "The Greastest Love Story - Pale Ale - 4.5%",
+        "untappd_url": "https://untappd.com/b/pretty-decent-beer-co-the-greatest-love-story/4483656",
+        "rating_untappd": 3.67,
+        "rating_count": 4303
+      },
+      {
+        "id": "c3",
+        "nombre": "Sports Mode - NEIPA - 6.2%",
+        "untappd_url": "https://untappd.com/b/pretty-decent-beer-co-sports-mode/6655650",
+        "rating_untappd": 4.03,
+        "rating_count": 78
+      }
+    ]
+  },
+  {
+    "id": "f8",
+    "nombre": "Track",
+    "Origen": "Manchester",
+    "logo": "logos/Track.webp",
+    "cervezas": [
+      {
+        "id": "c1",
+        "nombre": "Dreaming Of DDH Peacharine - NEIPA - 7.0%",
+        "untappd_url": "https://untappd.com/b/track-brewing-company-dreaming-of-ddh-peacharine/6245236",
+        "rating_untappd": 4.11,
+        "rating_count": 1270
+      },
+      {
+        "id": "c2",
+        "nombre": "Dreaming of DDH Nelson - NEIPA - 7.0%",
+        "untappd_url": "https://untappd.com/b/track-brewing-company-dreaming-of-ddh-nelson-ipa/4825989",
+        "rating_untappd": 3.92,
+        "rating_count": 2773
+      },
+      {
+        "id": "c3",
+        "nombre": "Nearly There - DIPA - 8.4%",
+        "untappd_url": "https://untappd.com/b/track-brewing-company-nearly-there/6663315",
+        "rating_untappd": 4.26,
+        "rating_count": 203
+      },
+      {
+        "id": "c4",
+        "nombre": "Abundance - Gold Top Milkshake DIPA - 8.4%",
+        "untappd_url": "https://untappd.com/b/track-brewing-company-abundance/6663314",
+        "rating_untappd": 4.3,
+        "rating_count": 471
+      }
+    ]
+  },
+  {
+    "id": "f9",
+    "nombre": "Soma",
+    "Origen": "España/Girona",
+    "logo": "logos/Soma.webp",
+    "cervezas": [
+      {
+        "id": "c1",
+        "nombre": "Offshore - West Coast IPA - 7.0%",
+        "untappd_url": "https://untappd.com/b/soma-beer-offshore/6671486",
+        "rating_untappd": 3.88,
+        "rating_count": 44
+      },
+      {
+        "id": "c2",
+        "nombre": "Diesel - DIPA - 8.0%",
+        "untappd_url": "https://untappd.com/b/soma-beer-diesel/6478632",
+        "rating_untappd": 4.12,
+        "rating_count": 1444
+      },
+      {
+        "id": "c3",
+        "nombre": "Midnight Club - QIPA - 12.0%",
+        "untappd_url": "https://untappd.com/b/soma-beer-midnight-club/6688959",
+        "rating_untappd": 4.14,
+        "rating_count": 16
+      },
+      {
+        "id": "c4",
+        "nombre": "Free Fall - NEIPA - 7.0%",
+        "untappd_url": "https://untappd.com/b/soma-beer-free-fall/6688962",
+        "rating_untappd": 4.22,
+        "rating_count": 22
+      }
+    ]
+  },
+  {
+    "id": "f10",
+    "nombre": "Verdant",
+    "Origen": "UK/Penryn",
+    "logo": "logos/Verdant.webp",
+    "cervezas": [
+      {
+        "id": "c1",
+        "nombre": "LeyLine (Feat Weird Walk) - NE Pale Ale - 5.2%",
+        "untappd_url": "https://untappd.com/b/verdant-brewing-co-leyline/6655485",
+        "rating_untappd": 3.99,
+        "rating_count": 409
+      },
+      {
+        "id": "c2",
+        "nombre": "Sideways - DIPA - 8.0%",
+        "untappd_url": "https://untappd.com/b/verdant-brewing-co-sideways/6682878",
+        "rating_untappd": 4.3,
+        "rating_count": 96
+      },
+      {
+        "id": "c3",
+        "nombre": "Timings End - NEIPA - 6.5%",
+        "untappd_url": "https://untappd.com/b/verdant-brewing-co-timing-s-end/4675334",
+        "rating_untappd": 4.13,
+        "rating_count": 9811
+      }
+    ]
+  },
+  {
+    "id": "f11",
+    "nombre": "Sudden Death",
+    "Origen": "Alemania/Lubeck",
+    "logo": "logos/SuddenDeath.webp",
+    "cervezas": [
+      {
+        "id": "c1",
+        "nombre": "Let´s Order A Pizza - TIPA - 9.5%",
+        "untappd_url": "https://untappd.com/b/sudden-death-brewing-co-let-s-order-a-pizza-2026/6665238",
+        "rating_untappd": 4.29,
+        "rating_count": 110
+      },
+      {
+        "id": "c2",
+        "nombre": "Echoes of Collapse - DIPA - 8.0%",
+        "untappd_url": "https://untappd.com/b/sudden-death-brewing-co-echoes-of-collapse/6683017",
+        "rating_untappd": 4.31,
+        "rating_count": 84
+      },
+      {
+        "id": "c3",
+        "nombre": "Fabulous Fruits of Doom - Smoothie Sour - 5.0%",
+        "untappd_url": "https://untappd.com/b/sudden-death-brewing-co-the-fabulous-fruits-of-doom/6637586",
+        "rating_untappd": 4.22,
+        "rating_count": 280
+      },
+      {
+        "id": "c4",
+        "nombre": "None The Wiser - Imperial Stout - 13.0%",
+        "untappd_url": "https://untappd.com/b/sudden-death-brewing-co-none-the-wiser/6637585",
+        "rating_untappd": 4.23,
+        "rating_count": 241
+      }
+    ]
+  },
+  {
+    "id": "f12",
+    "nombre": "Prizm",
+    "Origen": "Francia/Vendargues",
+    "logo": "logos/Prizm.webp",
+    "cervezas": [
+      {
+        "id": "c1",
+        "nombre": "Cheating Death (Feat Messorem) - DIPA - 8.0%",
+        "untappd_url": "https://untappd.com/b/prizm-brewing-co-cheating-death/6646589",
+        "rating_untappd": 4.17,
+        "rating_count": 199
+      },
+      {
+        "id": "c2",
+        "nombre": "End of All We Know (Feat Dry and Bitter)- TIPA - 9.0%",
+        "untappd_url": "https://untappd.com/b/prizm-brewing-co-end-of-all-we-know/6611923",
+        "rating_untappd": 4.06,
+        "rating_count": 263
+      },
+      {
+        "id": "c3",
+        "nombre": "More Pressure (Feat Internables) - Smoothie Sour - 6.0%",
+        "untappd_url": "https://untappd.com/b/prizm-brewing-co-more-pressure/6489634",
+        "rating_untappd": 4.14,
+        "rating_count": 464
+      }
+    ]
+  },
+  {
+    "id": "f13",
+    "nombre": "Vault City",
+    "Origen": "Edimburgo",
+    "logo": "logos/VaultCity.webp",
+    "cervezas": [
+      {
+        "id": "c1",
+        "nombre": "Baklava Drizzleberry Cheesecake - Smoothie Sour - 8.0%",
+        "untappd_url": "https://untappd.com/b/vault-city-brewing-baklava-drizzleberry-cheesecake/6505494",
+        "rating_untappd": 3.85,
+        "rating_count": 1287
+      },
+      {
+        "id": "c2",
+        "nombre": "Vault Dweller - Fruit Sour - 4.3%",
+        "untappd_url": "https://untappd.com/b/vault-city-brewing-vault-dweller/5559673",
+        "rating_untappd": 3.82,
+        "rating_count": 5211
+      },
+      {
+        "id": "c3",
+        "nombre": "A Lil Stoopid - Pastry Sour - 4.5%",
+        "untappd_url": "https://untappd.com/b/vault-city-brewing-a-lil-stoopid-strawberry-blackberry-and-coconut/6596060",
+        "rating_untappd": 4.18,
+        "rating_count": 1141
+      },
+      {
+        "id": "c4",
+        "nombre": "Fizzy Rainbow Belts - Pastry Sour - 6.0%",
+        "untappd_url": "https://untappd.com/b/vault-city-brewing-fizzy-rainbow-belts/6620394",
+        "rating_untappd": 4.04,
+        "rating_count": 999
+      }
+    ]
+  },
+  {
+    "id": "f14",
+    "nombre": "Tommie Sjef",
+    "Origen": "Paises Bajos/Den Helder",
+    "logo": "logos/TommieSjef.webp",
+    "cervezas": [
+      {
+        "id": "c1",
+        "nombre": "Silhouet - Wild Ale - 8.2%",
+        "untappd_url": "https://untappd.com/b/tommie-sjef-silhouet/5692716",
+        "rating_untappd": 4.02,
+        "rating_count": 1570
+      },
+      {
+        "id": "c2",
+        "nombre": "Sprong - Wild Ale - 6.8%",
+        "untappd_url": "https://untappd.com/b/tommie-sjef-sprong/5993795",
+        "rating_untappd": 4.11,
+        "rating_count": 1366
+      },
+      {
+        "id": "c3",
+        "nombre": "Druif 2025 - Wild Ale - 7.6%",
+        "untappd_url": "https://untappd.com/b/tommie-sjef-druif-2025/6612930",
+        "rating_untappd": 4.21,
+        "rating_count": 59
+      }
+    ]
+  },
+  {
+    "id": "f15",
+    "nombre": "Oso",
+    "Origen": "Madrid",
+    "logo": "logos/Oso.webp",
+    "cervezas": [
+      {
+        "id": "c1",
+        "nombre": "60KG Motueka - NEIPA - 6.5%",
+        "untappd_url": "https://untappd.com/b/oso-brew-co-60kg-motueka/6699990",
+        "rating_untappd": 4.04,
+        "rating_count": 211
+      },
+      {
+        "id": "c2",
+        "nombre": "Double Fresh- DIPA - 8.4%",
+        "untappd_url": "https://untappd.com/b/oso-brew-co-double-fresh/6699991",
+        "rating_untappd": 4.16,
+        "rating_count": 202
+      },
+      {
+        "id": "c3",
+        "nombre": "La Leche DIPA - Oat Cream DIPA - 8.4%",
+        "untappd_url": "https://untappd.com/b/oso-brew-co-la-leche-dipa-nectaron-krush-citra-mosaic-sabro/6638753",
+        "rating_untappd": 4.2,
+        "rating_count": 154
+      },
+      {
+        "id": "c4",
+        "nombre": "Cowabunga - Fruit Berliner Weisse - 6.0%",
+        "untappd_url": "https://untappd.com/b/oso-brew-co-cowabunga/6569999",
+        "rating_untappd": 3.72,
+        "rating_count": 348
+      }
+    ]
+  }
+]
